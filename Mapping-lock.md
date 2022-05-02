@@ -16,7 +16,7 @@ Current Mapper (area) - GitHub alias
 |In-Game name | Github alias | Area      |
 |-------------|--------------|-----------|
 | Eicara      | EatyMeatyYum | Bloodloch |
-|-------------|--------------|-----------|
+
 
 
 Queue
